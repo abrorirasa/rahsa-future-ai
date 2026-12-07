@@ -139,8 +139,6 @@ Total PnL harian terakhir: -5.78%
 Trading dihentikan otomatis?: True
 
 --- LINKUSDT ---
-LINKUSDT: BUY di harga 12.2920 (ATR: 0.3374, SL: 11.7859, TP: 13.3043)
-LINKUSDT: TAKE PROFIT kena di harga 13.4140, PnL: 9.13%
 LINKUSDT: BUY di harga 14.2240 (ATR: 0.4409, SL: 13.5627, TP: 15.5466)
 LINKUSDT: SELL (sinyal strategi) di harga 14.1470, PnL: -0.54%
 LINKUSDT: BUY di harga 13.4310 (ATR: 0.2741, SL: 13.0198, TP: 14.2534)
@@ -161,10 +159,6 @@ LINKUSDT: BUY di harga 10.4110 (ATR: 0.1602, SL: 10.1707, TP: 10.8916)
 LINKUSDT: STOP LOSS kena di harga 10.1130, PnL: -2.86%
 LINKUSDT: BUY di harga 10.1090 (ATR: 0.2223, SL: 9.7756, TP: 10.7759)
 LINKUSDT: STOP LOSS kena di harga 9.7390, PnL: -3.66%
-LINKUSDT: BUY di harga 9.5610 (ATR: 0.2794, SL: 9.142, TP: 10.3991)
-LINKUSDT: STOP LOSS kena di harga 9.0710, PnL: -5.12%
-LINKUSDT: BUY di harga 8.8850 (ATR: 0.305, SL: 8.4275, TP: 9.8)
-LINKUSDT: STOP LOSS kena di harga 8.3430, PnL: -6.1%
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
@@ -180,7 +174,16 @@ LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian 
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
-Total PnL harian terakhir: -8.52%
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+Total PnL harian terakhir: -6.42%
 Trading dihentikan otomatis?: True
 
 --- LTCUSDT ---
