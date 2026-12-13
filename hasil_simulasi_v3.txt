@@ -194,8 +194,8 @@ Total PnL harian terakhir: -6.42%
 Trading dihentikan otomatis?: True
 
 --- LTCUSDT ---
-LTCUSDT: BUY di harga 67.8400 (ATR: 1.7079, SL: 65.2782, TP: 72.9636)
-LTCUSDT: SELL (sinyal strategi) di harga 70.2300, PnL: 3.52%
+LTCUSDT: BUY di harga 67.4600 (ATR: 1.7257, SL: 64.8714, TP: 72.6371)
+LTCUSDT: SELL (sinyal strategi) di harga 70.2300, PnL: 4.11%
 LTCUSDT: BUY di harga 68.9900 (ATR: 0.9914, SL: 67.5029, TP: 71.9643)
 LTCUSDT: STOP LOSS kena di harga 66.9800, PnL: -2.91%
 LTCUSDT: BUY di harga 66.1400 (ATR: 1.1671, SL: 64.3893, TP: 69.6414)
@@ -259,5 +259,5 @@ LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian t
 LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
-Total PnL harian terakhir: -8.89%
+Total PnL harian terakhir: -8.31%
 Trading dihentikan otomatis?: True
