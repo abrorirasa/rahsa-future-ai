@@ -2,8 +2,8 @@
 
 
 --- BTCUSDT ---
-BTCUSDT: BUY di harga 82427.7200 (ATR: 910.8729, SL: 81061.4107, TP: 85160.3386)
-BTCUSDT: SELL (sinyal strategi) di harga 82988.3600, PnL: 0.68%
+BTCUSDT: BUY di harga 82664.0100 (ATR: 920.5557, SL: 81283.1764, TP: 85425.6771)
+BTCUSDT: SELL (sinyal strategi) di harga 82988.3600, PnL: 0.39%
 BTCUSDT: BUY di harga 83465.9400 (ATR: 945.2564, SL: 82048.0554, TP: 86301.7093)
 BTCUSDT: STOP LOSS kena di harga 81641.4400, PnL: -2.19%
 BTCUSDT: BUY di harga 81282.3300 (ATR: 821.5243, SL: 80050.0436, TP: 83746.9029)
@@ -78,12 +78,12 @@ BTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian t
 BTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 BTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 BTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
-Total PnL harian terakhir: -7.93%
+Total PnL harian terakhir: -8.22%
 Trading dihentikan otomatis?: True
 
 --- SOLUSDT ---
-SOLUSDT: BUY di harga 110.4400 (ATR: 2.1743, SL: 107.1786, TP: 116.9629)
-SOLUSDT: SELL (sinyal strategi) di harga 111.7200, PnL: 1.16%
+SOLUSDT: BUY di harga 110.6900 (ATR: 2.1786, SL: 107.4221, TP: 117.2257)
+SOLUSDT: SELL (sinyal strategi) di harga 111.7200, PnL: 0.93%
 SOLUSDT: BUY di harga 103.8800 (ATR: 2.6129, SL: 99.9607, TP: 111.7186)
 SOLUSDT: SELL (sinyal strategi) di harga 105.8600, PnL: 1.91%
 SOLUSDT: BUY di harga 102.8500 (ATR: 1.5829, SL: 100.4757, TP: 107.5986)
@@ -96,8 +96,6 @@ SOLUSDT: BUY di harga 90.1300 (ATR: 2.0571, SL: 87.0443, TP: 96.3014)
 SOLUSDT: STOP LOSS kena di harga 86.5400, PnL: -3.98%
 SOLUSDT: BUY di harga 87.4700 (ATR: 1.1929, SL: 85.6807, TP: 91.0486)
 SOLUSDT: STOP LOSS kena di harga 85.5700, PnL: -2.17%
-SOLUSDT: BUY di harga 86.1100 (ATR: 1.3836, SL: 84.0346, TP: 90.2607)
-SOLUSDT: STOP LOSS kena di harga 82.3000, PnL: -4.42%
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
@@ -139,12 +137,14 @@ SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian t
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
-Total PnL harian terakhir: -9.31%
+SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+Total PnL harian terakhir: -5.12%
 Trading dihentikan otomatis?: True
 
 --- LINKUSDT ---
-LINKUSDT: BUY di harga 12.8520 (ATR: 0.3269, SL: 12.3617, TP: 13.8326)
-LINKUSDT: SELL (sinyal strategi) di harga 13.0120, PnL: 1.24%
+LINKUSDT: BUY di harga 12.9510 (ATR: 0.3287, SL: 12.4579, TP: 13.9371)
+LINKUSDT: SELL (sinyal strategi) di harga 13.0120, PnL: 0.47%
 LINKUSDT: BUY di harga 12.4190 (ATR: 0.3398, SL: 11.9093, TP: 13.4384)
 LINKUSDT: STOP LOSS kena di harga 11.7710, PnL: -5.22%
 LINKUSDT: BUY di harga 11.5680 (ATR: 0.2228, SL: 11.2338, TP: 12.2364)
@@ -186,12 +186,12 @@ LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian 
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LINKUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
-Total PnL harian terakhir: -6.76%
+Total PnL harian terakhir: -7.54%
 Trading dihentikan otomatis?: True
 
 --- LTCUSDT ---
-LTCUSDT: BUY di harga 63.7500 (ATR: 1.3007, SL: 61.7989, TP: 67.6521)
-LTCUSDT: SELL (sinyal strategi) di harga 64.0200, PnL: 0.42%
+LTCUSDT: BUY di harga 64.2100 (ATR: 1.2943, SL: 62.2686, TP: 68.0929)
+LTCUSDT: SELL (sinyal strategi) di harga 64.0200, PnL: -0.3%
 LTCUSDT: BUY di harga 59.0100 (ATR: 1.5543, SL: 56.6786, TP: 63.6729)
 LTCUSDT: SELL (sinyal strategi) di harga 61.4800, PnL: 4.19%
 LTCUSDT: BUY di harga 59.4000 (ATR: 0.9407, SL: 57.9889, TP: 62.2221)
@@ -250,5 +250,6 @@ LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian t
 LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
-Total PnL harian terakhir: -9.37%
+LTCUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
+Total PnL harian terakhir: -10.09%
 Trading dihentikan otomatis?: True
