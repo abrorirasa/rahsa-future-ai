@@ -80,8 +80,8 @@ Total PnL harian terakhir: -8.61%
 Trading dihentikan otomatis?: True
 
 --- SOLUSDT ---
-SOLUSDT: BUY di harga 109.6900 (ATR: 2.0543, SL: 106.6086, TP: 115.8529)
-SOLUSDT: SELL (sinyal strategi) di harga 111.7200, PnL: 1.85%
+SOLUSDT: BUY di harga 109.9400 (ATR: 2.0264, SL: 106.9004, TP: 116.0193)
+SOLUSDT: SELL (sinyal strategi) di harga 111.7200, PnL: 1.62%
 SOLUSDT: BUY di harga 103.8800 (ATR: 2.6129, SL: 99.9607, TP: 111.7186)
 SOLUSDT: SELL (sinyal strategi) di harga 105.8600, PnL: 1.91%
 SOLUSDT: BUY di harga 102.8500 (ATR: 1.5829, SL: 100.4757, TP: 107.5986)
@@ -137,7 +137,7 @@ SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian t
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
 SOLUSDT: Sinyal BUY muncul tapi DITOLAK: Trading dihentikan: batas rugi harian tercapai
-Total PnL harian terakhir: -8.62%
+Total PnL harian terakhir: -8.85%
 Trading dihentikan otomatis?: True
 
 --- LINKUSDT ---
